@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0",
+  "aiperf_version": "0.7.0",
+  "benchmark_id": "2f87e31d-45df-4e0b-a21b-7e263ba4aa30",
+  "error_request_count": {
+    "unit": "requests",
+    "avg": 100.0
+  },
+  "error_isl": {
+    "unit": "tokens",
+    "avg": 550.0,
+    "p1": 550.0,
+    "p5": 550.0,
+    "p10": 550.0,
+    "p25": 550.0,
+    "p50": 550.0,
+    "p75": 550.0,
+    "p90": 550.0,
+    "p95": 550.0,
+    "p99": 550.0,
+    "min": 550.0,
+    "max": 550.0,
+    "std": 0.0
+  },
+  "total_error_isl": {
+    "unit": "tokens",
+    "avg": 55000.0
+  },
+  "telemetry_data": {
+    "summary": {
+      "endpoints_configured": [],
+      "endpoints_successful": [],
+      "start_time": "2026-04-07T18:29:19.512491",
+      "end_time": "2026-04-07T18:29:21.619971"
+    },
+    "endpoints": {},
+    "error_summary": []
+  },
+  "input_config": {
+    "endpoint": {
+      "model_names": [
+        "Qwen/Qwen2.5-1.5B-Instruct"
+      ],
+      "type": "chat",
+      "streaming": true,
+      "urls": [
+        "http://192.168.49.2:30100"
+      ]
+    },
+    "loadgen": {
+      "concurrency": 1,
+      "arrival_pattern": "concurrency_burst",
+      "request_count": 100
+    },
+    "cli_command": "aiperf profile --log-level 'warning' --model 'Qwen/Qwen2.5-1.5B-Instruct' --url 'http://192.168.49.2:30100' --endpoint-type 'chat' --streaming --concurrency 1 --request-count 100",
+    "benchmark_id": "2f87e31d-45df-4e0b-a21b-7e263ba4aa30"
+  },
+  "was_cancelled": false,
+  "error_summary": [
+    {
+      "error_details": {
+        "code": 404,
+        "type": "Not Found",
+        "message": "{\"message\":\"Model not found\",\"type\":\"Not Found\",\"code\":404}"
+      },
+      "count": 100
+    }
+  ],
+  "start_time": "2026-04-07T18:29:19.512491",
+  "end_time": "2026-04-07T18:29:19.609743"
+}

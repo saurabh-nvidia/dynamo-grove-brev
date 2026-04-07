@@ -1,0 +1,20 @@
+apiVersion: nvidia.com/v1beta1
+kind: DynamoGraphDeploymentRequest
+metadata:
+  name: sla-driven-deployment
+spec:
+  model: "Qwen/Qwen2.5-32B"
+  backend: vllm
+  image: "nvcr.io/nvidia/ai-dynamo/dynamo-frontend:1.0.0"
+  workload:
+    isl: 8192      # Average input sequence length (tokens)
+    osl: 1024   
+  sla:
+    ttft: 2000.0    # Target Time To First Token (milliseconds)
+    itl: 200.0  
+  hardware:
+    numGpusPerNode: 4
+    totalGpus: 4
+    gpuSku: "h100_sxm"
+    vramMb: 81920
+

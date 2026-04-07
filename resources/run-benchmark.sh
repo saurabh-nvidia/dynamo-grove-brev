@@ -17,7 +17,7 @@ if [ -z "$NODE_IP" ]; then
 fi
 
 FRONTEND_URL="http://$NODE_IP:30100"
-MODEL="Qwen/Qwen2.5-1.5B-Instruct"
+MODEL="Qwen/Qwen3-0.6B"
 
 # Check if aiperf is installed
 if ! command -v aiperf &> /dev/null; then
